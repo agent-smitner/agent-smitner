@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="460" height="460" role="img">
+<title>A wind-up robot kiwi, calm, with a laser in its eye.</title>
+<rect width="1024" height="1024" fill="#0f3d2e"/>
+<g transform="translate(476 520) rotate(0) scale(0.94) translate(-512 -512)"><g transform="rotate(-10 432 320)" fill="none" stroke="#7dff5a" stroke-width="48"><path d="M432 368 V160"/><circle cx="336" cy="160" r="80"/><circle cx="528" cy="160" r="80"/></g><path d="M368 720V880H432M496 720V880H560" fill="none" stroke="#86d9b1" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/><path d="M701.6 401A640 640 0 0 1 816 904A640 640 0 0 0 610.4 431Z" fill="#86d9b1"/><path d="M352 318.8A448 448 0 0 1 695.3 328.4A96 96 0 0 1 711.3 494.5A160 160 0 0 0 648.7 584.7A224 224 0 1 1 352 318.8Z" fill="#86d9b1"/><path d="M728 416A72 72 0 0 1 584 416Z" fill="#0f3d2e"/><circle cx="656" cy="416" r="54" fill="#efffe8"/><path d="M656 389A27 27 0 0 0 656 443H1216V389Z" fill="#7dff5a"/><path d="M656 407A9 9 0 0 0 656 425H1216V407Z" fill="#efffe8"/><path d="M584 416A72 72 0 0 1 728 416Z" fill="#3f9472"/></g>
+</svg>
